@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#030204">
+<title>LazerProOk1: плеер SoundCloud Mod и набор интерфейса Ice</title>
+<meta name="description" content="Проекты LazerProOk1: SoundCloud Mod, бесплатный плеер SoundCloud для Windows, Linux и macOS, и Ice, набор для интерфейсов на HTML, CSS и JavaScript.">
+<link rel="canonical" href="https://lazerprook1.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Проекты LazerProOk1">
+<meta property="og:description" content="Плеер SoundCloud для компьютера и набор для интерфейсов. Код открыт.">
+<meta property="og:url" content="https://lazerprook1.github.io/">
+<meta property="og:image" content="https://lazerprook1.github.io/assets/share.jpg">
+<link rel="icon" href="./assets/favicon.png" type="image/png">
+<style>
+@font-face { font-family: Onest; src: url(./assets/onest-cyrillic.woff2) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: Onest; src: url(./assets/onest-latin.woff2) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122; }
+:root { color-scheme: dark; --edge: clamp(20px, 4.4vw, 76px); --out: cubic-bezier(.16, 1, .3, 1); }
+* { box-sizing: border-box; margin: 0; }
+html { background: #030204; -webkit-text-size-adjust: 100%; }
+body { font: 400 18px/1.5 Onest, system-ui, sans-serif; color: rgb(255 255 255 / .7); -webkit-font-smoothing: antialiased; max-width: 1440px; margin: auto; padding: 0 var(--edge); }
+img { display: block; width: 100%; height: auto; }
+h1, h2 { color: #fff; text-wrap: balance; }
+h1 { font-size: 18px; font-weight: 560; letter-spacing: -.02em; }
+h2 { font-size: clamp(40px, 5.2vw, 80px); line-height: 1; letter-spacing: -.05em; font-weight: 600; }
+p { max-width: 42ch; margin: 18px 0 28px; text-wrap: pretty; }
+a { color: inherit; }
+header, footer { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; padding: 26px 0; }
+section { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: clamp(28px, 4.5vw, 72px); align-items: center; padding: clamp(28px, 5vw, 72px) 0; }
+section + section { grid-template-columns: minmax(0, 8fr) minmax(0, 5fr); }
+section + section .shot { order: -1; }
+.shot { border-radius: 14px; overflow: hidden; }
+.buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn { display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 13px; font-size: 17px; font-weight: 560; color: #fff; text-decoration: none; background: rgb(255 255 255 / .1); transition: transform .35s var(--out), background-color .25s; }
+.btn:hover { background: rgb(255 255 255 / .17); transform: scale(1.025); }
+.btn.main { background: #fff; color: #08070a; }
+:focus-visible { outline: 2px solid #fff; outline-offset: 4px; border-radius: 10px; }
+footer { font-size: 15px; color: rgb(255 255 255 / .55); }
+@media (min-width: 861px) {
+  section:first-child { align-items: start; }
+  section:first-child > div { padding-top: clamp(40px, 9vw, 130px); }
+}
+@media (max-width: 860px) {
+  section, section + section { grid-template-columns: minmax(0, 1fr); }
+  section + section .shot { order: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:hover { transform: none; } }
+</style>
+</head>
+<body>
+<header><h1>LazerProOk1</h1><a href="https://github.com/LazerProOk1">GitHub</a></header>
+<main>
+<section>
+  <div>
+    <h2>SoundCloud Mod</h2>
+    <p>Бесплатный плеер SoundCloud для Windows, Linux и macOS. Слышит голос в песне и сам подгоняет под него текст. Любимое играет и без интернета.</p>
+    <div class="buttons"><a class="btn main" href="/soundcloud_mod/">Посмотреть и скачать</a><a class="btn" href="https://github.com/LazerProOk1/soundcloud_mod">Код</a></div>
+  </div>
+  <a class="shot" href="/soundcloud_mod/" tabindex="-1" aria-hidden="true"><img src="./assets/player.webp" alt="" width="1400" height="1707"></a>
+</section>
+<section>
+  <div>
+    <h2>Ice</h2>
+    <p>Набор для интерфейсов на чистых HTML, CSS и JavaScript: кнопки, таблицы, графики и 229 живых иконок. Подходит к React, Vue и страницам без сборки.</p>
+    <div class="buttons"><a class="btn main" href="/led-ui/ice/gallery.html">Открыть галерею</a><a class="btn" href="https://github.com/LazerProOk1/led-ui">Код</a></div>
+  </div>
+  <a class="shot" href="/led-ui/ice/gallery.html" tabindex="-1" aria-hidden="true"><img src="./assets/kit.jpg" alt="" width="1400" height="875" loading="lazy"></a>
+</section>
+</main>
+<footer><span>Код обоих проектов открыт под лицензией MIT.</span><span>SoundCloud Mod не связан с SoundCloud.</span></footer>
+</body>
+</html>
